@@ -1,8 +1,5 @@
 # Etapa 1 — Análise exploratória
 
-Cobre o item 2a do enunciado: problema, fonte, instâncias e atributos, classe e seu
-balanceamento, qualidade dos dados, gráficos e tabelas.
-
 ## Como rodar
 
 ```bash

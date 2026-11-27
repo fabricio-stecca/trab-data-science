@@ -1,9 +1,5 @@
 # MLP — rede neural multicamadas (PyTorch)
 
-Rede neural configurável por YAML, para testar várias abordagens trocando só a configuração.
-Segue o protocolo comum ([README da raiz](../README.md#protocolo-de-avaliação-igual-para-todos-os-algoritmos)):
-divisão, limiar e métricas vêm de `common/protocolo.yaml`.
-
 ## Como rodar
 
 A partir da raiz do projeto:

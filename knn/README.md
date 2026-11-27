@@ -1,8 +1,5 @@
 # KNN — k vizinhos mais próximos
 
-Implementação: `KNeighborsClassifier` (scikit-learn). Segue o protocolo comum
-([README da raiz](../README.md#protocolo-de-avaliação-igual-para-todos-os-algoritmos)).
-
 ## Como funciona
 
 Para classificar um cliente, calcula a distância dele a todos os clientes do treino, pega os

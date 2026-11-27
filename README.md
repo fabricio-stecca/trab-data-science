@@ -84,10 +84,3 @@ divisão (em 30 divisões diferentes a AUC da MLP variou com desvio de ~0,03). C
 configuração são escolhidos na validação, as métricas de validação são otimistas — o desempenho
 a relatar é o do teste. Para medir a variação, repita com outros valores de `split.seed`.
 
-## Status
-
-- [x] Análise exploratória
-- [x] MLP (PyTorch), KNN, Random Forest e Gradient Boosting, com várias parametrizações cada
-- [x] Comparação entre algoritmos (`comparar.py`)
-- [ ] Relatório em PDF (inclui descrição/pseudocódigo dos algoritmos não vistos em sala e a
-      declaração de uso de IA generativa exigida no enunciado)

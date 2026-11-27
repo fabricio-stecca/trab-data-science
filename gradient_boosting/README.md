@@ -1,8 +1,5 @@
 # Gradient Boosting
 
-Implementação: `HistGradientBoostingClassifier` (scikit-learn). Segue o protocolo comum
-([README da raiz](../README.md#protocolo-de-avaliação-igual-para-todos-os-algoritmos)).
-
 ## Como funciona
 
 Treina árvores pequenas **em sequência**. Cada nova árvore é ajustada ao gradiente da loss
